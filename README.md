@@ -4,8 +4,8 @@ Nesta atividade individual de Engenharia de Software, investiguei se uma amostra
 
 ## Notebooks da entrega
 
-- [Laboratório com a base ADULT](01_laboratorio_entrega.ipynb) — partes A a D e os cinco itens de **“Para entregar”**, na ordem do enunciado.
-- [Reprodução com microdados do TSE](02_reproducao_brasil_entrega.ipynb) — justificativa da base, controle com o ADULT dos autores, análise das candidaturas e implicações para divulgação.
+- [Laboratório com a base ADULT](01_laboratorio.ipynb) — partes A a D e os cinco itens de **“Para entregar”**, na ordem do enunciado.
+- [Reprodução com microdados do TSE](02_reproducao_brasil.ipynb) — justificativa da base, controle com o ADULT dos autores, análise das candidaturas e implicações para divulgação.
 
 Todas as células de código foram executadas, e as saídas estão salvas nos notebooks.
 
